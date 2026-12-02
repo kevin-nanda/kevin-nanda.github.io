@@ -219,30 +219,28 @@
 
                         <div class="clearfix"></div>
 
-                        <div class="col-lg-4 col-md-6 col-12">
+                         <div class="col-lg-4 col-md-6 col-12">
                             <div class="projects-thumb">
                                 <div class="projects-info">
                                     <small class="projects-tag">C++</small>
-
-                                    <h3 class="projects-title">A faire</h3>
+                                    <h4 class="projects-title">Tic-Tac-Toe</h4>
                                 </div>
 
-                                <a href="" class="popup-image">
-                                    <img src="" class="projects-image img-fluid" alt="">
+                                <a href="#" data-bs-toggle="modal" data-bs-target="#modalTicTacToe">
+                                    <img src="images/Tic_tac_toe.jpg" class="projects-image img-fluid" alt="Aperçu du jeu Tic-Tac-Toe">
                                 </a>
                             </div>
                         </div>
-
                         <div class="col-lg-4 col-md-6 col-12">
                             <div class="projects-thumb">
                                 <div class="projects-info">
                                     <small class="projects-tag">HTML</small>
 
-                                    <h4 class="projects-title">Conception et déploiement de ce portfolio sur GitHub Pages</h4>
+                                    <h4 class="projects-title">Conception et déploiement de ce portfolio</h4>
                                 </div>
 
-                                <a href="https://kevin-nanda.github.io/" class="popup-image">
-                                    <img src="images/image portfolio.png" class="projects-image img-fluid" alt="">
+                                <a href="https://kevin-nanda.github.io/" target="_blank" rel="noopener noreferrer">
+                                    <img src="images/image portfolio.png" class="projects-image img-fluid" alt="image portfolio">
                                 </a>
                             </div>
                         </div>
@@ -363,6 +361,48 @@
                     </div>
                 </div>
             </section>
+
+        
+            <div class="modal fade" id="modalTicTacToe" tabindex="-1" aria-labelledby="modalTicTacToeLabel" aria-hidden="true">
+                <div class="modal-dialog modal-lg modal-dialog-centered">
+                    <div class="modal-content">
+                        
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="modalTicTacToeLabel">Jeu du Morpion (Tic-Tac-Toe) — C++</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                        </div>
+
+                        <div class="modal-body">
+                            <!-- Galerie de 2 photos : le jeu en console et un extrait du code -->
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <img src="images/interface_morpion.png" class="img-fluid rounded border" alt="Exécution du jeu en console">
+                                    <small class="text-muted d-block text-center mt-1">Aperçu d'une partie dans le terminal</small>
+                                </div>
+                                <div class="col-md-6">
+                                    <img src="images/photo_code.png" class="img-fluid rounded border" alt="Extrait du code C++">
+                                    <small class="text-muted d-block text-center mt-1">Extrait du code source (vecteurs et fonctions)</small>
+                                </div>
+                            </div>
+
+                            <!-- Petite description -->
+                            <p>
+                                Développement d'un jeu du Morpion en console dans le cadre de mon apprentissage du <strong>C++</strong> en 1re année de BUT Informatique. 
+                                Le programme utilise des <strong>vecteurs (<code>std::vector</code>)</strong>, des fonctions modulaires et propose deux modes de jeu : 
+                                <strong>2 joueurs en local</strong> ou <strong>1 joueur contre l'ordinateur</strong> (coups aléatoires avec vérification des cases libres et détection automatique des alignements gagnants).
+                            </p>
+                        </div>
+
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                            <a href="https://github.com/kevin-nanda/tic-tac-toe-cpp" target="_blank" rel="noopener noreferrer" class="custom-btn btn">
+                                Voir le code sur GitHub
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
 
         </main>
 
